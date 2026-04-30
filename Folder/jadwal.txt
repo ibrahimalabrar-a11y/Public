@@ -1,0 +1,1 @@
+{"tanggal":"2026-04-30","nama":"Adik","tugas":["LF","LS","B","MS","MM"]}
